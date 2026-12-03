@@ -8,6 +8,21 @@ I build gameplay systems, prototypes, and interactive Unity experiences with a f
 
 ## Featured Projects
 
+### Curse of the Plunder
+
+A pirate-themed Unity action game where players battle through rooms, collect loot, and extract.
+
+**Role:** Unity gameplay and tools developer
+
+**What I worked on:**
+- Implemented player movement, the basic skeleton, the boss, and most of the enemy roster. Built boss attacks including tentacle strikes and curved projectiles.
+- Built Unity level-authoring tools to assemble and track rooms, configure room types and clear conditions, and set up enemy encounters.
+- Implemented the minimap and door-driven room transitions, including the timing and effects for moving between rooms.
+- Built crafting, items, and inventory features, including pickups, item swapping, and loadouts that update player stats.
+- Implemented level selection and extraction flow, added objective UI, and fixed gameplay and persistence bugs found during QA.
+
+**Tech:** Unity, C#, ScriptableObjects, Unity Editor tooling, gameplay UI
+
 ### Night Of The Beasts
 
 [Play on itch.io](https://yonatanamm.itch.io/night-of-the-beasts) | [Watch gameplay video](https://www.youtube.com/watch?v=hqETotdr46I)
@@ -50,20 +65,6 @@ I build gameplay systems, prototypes, and interactive Unity experiences with a f
 
 **Tech:** Unity, C#, player controller, gameplay modifiers
 
-### Procedural Dungeon Generator
-
-[Play on itch.io](https://hensayag.itch.io/dungeon-crawler)
-
-**Role:** Unity systems developer
-
-**What I worked on:**
-- Built the procedural generation system for dungeon layouts.
-- Implemented dungeon behaviors and rules for how generated spaces function.
-- Created enemy spawning logic tied to dungeon structure and gameplay flow.
-- Developed save and load systems for preserving player and dungeon progress.
-
-**Tech:** Unity, C#, procedural generation, enemy spawning, save/load systems
-
 ## Technical Focus
 
 - **Main stack:** Unity 2D/3D, C#
@@ -73,5 +74,6 @@ I build gameplay systems, prototypes, and interactive Unity experiences with a f
 
 ## Contact
 
-- Email: [ylb.hen.sayag@gmail.com](mailto:ylb.hen.sayag@gmail.com)
 - LinkedIn: [Chen Sayag](https://www.linkedin.com/in/chen-sayag-908794291/)
+- Email: [ylb.hen.sayag@gmail.com](mailto:ylb.hen.sayag@gmail.com)
+- Phone: 054-6154959
